@@ -1,0 +1,400 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: white;
+    line-height: 1.7;
+}
+
+header {
+    background: #111c32;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #a78bfa;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    background: linear-gradient(120deg, #111c32, #25205a);
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 10px 0;
+}
+
+.hero h1 span {
+    color: #a78bfa;
+}
+
+.hero p {
+    max-width: 600px;
+    color: #cbd5e1;
+}
+
+.profile-photo {
+    width: 180px;
+    height: 230px;
+    object-fit: cover;
+    object-position: center;
+    border: 4px solid #a78bfa;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.4);
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #8b5cf6;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.btn:hover {
+    background: #6d28d9;
+}
+
+.section-title {
+    color: #a78bfa;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: #17243c;
+    padding: 25px;
+    border-radius: 12px;
+    margin: 15px 0;
+    border: 1px solid #293954;
+}
+
+.card h3 {
+    color: #c4b5fd;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #cbd5e1;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill {
+    background: #312e81;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: white;
+}
+
+.contact a {
+    color: #c4b5fd;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    color: #a78bfa;
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #111c32;
+    color: #cbd5e1;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        margin: auto;
+    }
+
+    .profile-photo {
+        width: 150px;
+        height: 190px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MyPortfolio.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <p>HELLO, WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hi, I'm <span>Prajakta Lahole</span></h1>
+
+        <h2>Computer Engineering Student</h2>
+
+        <p>
+            I am a passionate engineering student interested
+            in technology, programming and learning new skills.
+            Welcome to my personal portfolio website.
+        </p>
+
+        <a href="#about" class="btn">Explore My Portfolio</a>
+    </div>
+
+    <!-- PASSPORT SIZE PHOTO -->
+    <div>
+        <img src="profile.jpg"
+             alt="Prajakta Lahole Profile Photo"
+             class="profile-photo">
+    </div>
+
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="card">
+        <p>
+            Hello! I'm a B.Tech Computer Engineering student
+            passionate about technology, programming, and problem-solving.
+
+            I'm currently building my technical skills in C++ and Python
+            while practicing Data Structures and Algorithms through
+            coding challenges.
+
+            I enjoy exploring new technologies, learning how software
+            works, and improving my coding skills through consistent
+            practice.
+
+            I use GitHub to document my coding journey and showcase
+            my practice and projects.
+
+            My goal is to become a skilled software developer,
+            build useful projects, and continuously grow in the tech industry.
+
+            I'm always eager to learn, explore new opportunities,
+            and connect with people who share an interest in technology
+            and innovation.
+        </p>
+    </div>
+
+</section>
+
+<!-- EDUCATION SECTION -->
+<section id="education">
+
+    <h2 class="section-title">My Education</h2>
+
+    <div class="card">
+        <h3>Bachelor of Engineering – Computer Engineering</h3>
+        <p>Zeal College of Engineering and Research, Pune</p>
+        <p>Academic Year: 2026-27</p>
+        <p>Status: Currently Pursuing</p>
+    </div>
+
+    <div class="card">
+        <h3>Higher Secondary Education (12th)</h3>
+        <p>College Name: Shree Jageshwar College, Wadegaon, Akola</p>
+        <p>Percentage: 81.06%</p>
+        <p>Year: 2024</p>
+    </div>
+
+    <div class="card">
+        <h3>Secondary Education (10th)</h3>
+        <p>School Name: Shree Jageshwar School, Wadegaon, Akola</p>
+        <p>Percentage: 91.06%</p>
+        <p>Year: 2022</p>
+    </div>
+
+</section>
+
+<!-- SKILLS SECTION -->
+<section id="skills">
+
+    <h2 class="section-title">My Skills</h2>
+
+    <div class="skills">
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">C Programming</span>
+        <span class="skill">Java</span>
+        <span class="skill">Communication</span>
+        <span class="skill">Teamwork</span>
+        <span class="skill">Problem Solving</span>
+    </div>
+
+</section>
+
+<!-- PROJECTS SECTION -->
+<section id="projects">
+
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="card">
+        <h3>Expense Tracker</h3>
+
+        <p>
+            Problem Statement: Managing daily expenses manually can
+            make it difficult to track spending and maintain a budget.
+            This website aims to help users record, categorize, and
+            monitor their daily expenses efficiently.
+        </p>
+
+        <p><b>Technologies:</b> HTML, CSS, JavaScript</p>
+    </div>
+
+    <div class="card">
+        <h3>Canteen Management System</h3>
+
+        <p>
+            Problem Statement: Manual food ordering and billing in
+            a canteen can be time-consuming and prone to errors.
+            This website aims to simplify food ordering, cart
+            management, and bill calculation.
+        </p>
+
+        <p>
+            <b>Technologies Used:</b> HTML, CSS, JavaScript
+        </p>
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact">
+
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="card">
+
+        <p><b>Name:</b> Prajakta Lahole</p>
+
+        <p>
+            <b>Email:</b>
+            <a href="mailto:laholeprajakta0722@gmail.com">
+                laholeprajakta0722@gmail.com
+            </a>
+        </p>
+
+        <p><b>Phone:</b> 8208555717</p>
+
+        <p><b>Location:</b> Pune, Maharashtra</p>
+
+        <p>
+            <b>LinkedIn:</b>
+            <a href="#" target="_blank">www.linkedin.com/in/prajakta-lahole-300040453</a>
+        </p>
+
+        <p>
+            <b>GitHub:</b>
+            <a href="#" target="_blank">https://github.com/prajaktalahole</a>
+        </p>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>Prajakta Lahole | All Rights Reserved</p>
+    <p>Designed with HTML, CSS and JavaScript</p>
+</footer>
+
+</body>
+</html>
